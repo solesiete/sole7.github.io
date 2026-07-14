@@ -1,0 +1,10 @@
+{
+  "names": {
+    "sole7": "56998b16c4094d8da5939dbfdc401759d1270b5fcb931a666864356b95873f01"
+  },
+  "relays": {
+    "56998b16c4094d8da5939dbfdc401759d1270b5fcb931a666864356b95873f01": [
+      "wss://relay.primal.net"
+    ]
+  }
+}
